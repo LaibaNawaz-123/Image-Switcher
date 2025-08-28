@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Switcher</title>
+    <style>
+        .image-container{
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+<div class="img">
+    <img id="main" src="./pic3.webp" alt="" width="500px">
+</div>
+<div class="image-container">
+<img id="pic1" onclick="changeimge(this)" src="./pic1.jpeg" alt="" width="100px">
+<img id="pic2" onclick="changeimge(this)" src="./pic2.jpeg" alt="" width="100px" height="73px">
+<img id="pic3" onclick="changeimge(this)" src="./pic3.webp" alt="" width="100px" height="73px">
+<img id="pic4" onclick="changeimge(this)" src="./pic4.webp" alt="" width="100px" height="73px">
+</div>
+
+
+
+
+<script>
+    function changeimge(image) {
+        let main=document.getElementById("main");
+    main.src=image.src;
+    }
+    
+</script>
+
+</body>
+</html>
